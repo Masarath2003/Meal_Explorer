@@ -1,0 +1,51 @@
+/* Custom colors and spacing to complement Bootstrap */
+body {
+    background-color: #f8f7f2;
+    color: #213c32;
+    font-family: system-ui, Arial, sans-serif;
+}
+
+.site-header, .site-footer {
+    background-color: #173e35;
+    color: #ffffff;
+}
+
+.brand-dot { color: #ffc77b; }
+.site-header a:hover, .site-footer a:hover { color: #ffc77b !important; }
+.site-footer a { color: #f6d9a9; }
+
+.hero {
+    background: linear-gradient(115deg, #e2eee3, #fff1dc);
+    border-bottom: 1px solid #e2e4da;
+}
+
+.eyebrow {
+    color: #39705a;
+    font-size: 0.75rem;
+    font-weight: 750;
+    letter-spacing: 0.14em;
+}
+
+.hero-copy { color: #4a6257; max-width: 580px; }
+.search-panel { background-color: white; max-width: 900px; }
+.form-control:focus { border-color: #39705a; box-shadow: 0 0 0 0.2rem #39705a25; }
+
+.btn-search { background-color: #235d47; color: white; }
+.btn-search:hover, .btn-search:focus-visible { background-color: #173e35; color: white; }
+
+.meal-card {
+    border: 1px solid #e6e7df;
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.meal-card:hover { transform: translateY(-3px); box-shadow: 0 0.5rem 1.2rem #173e3515; }
+.meal-card img { width: 100%; height: 220px; object-fit: cover; background: #e2eee3; }
+.meal-id { color: #526d60; font-size: 0.85rem; }
+.instructions { white-space: pre-line; line-height: 1.6; font-size: 0.92rem; }
+.meal-card summary { color: #235d47; cursor: pointer; font-weight: 650; }
+
+@media (prefers-reduced-motion: reduce) {
+    .meal-card { transition: none; }
+    .meal-card:hover { transform: none; }
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meal Explorer</title>
+    <!-- Bootstrap CSS framework -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <header class="site-header">
+        <nav class="navbar navbar-dark container py-3">
+            <a class="navbar-brand fw-bold" href="index.html">Meal Explorer<span class="brand-dot">.</span></a>
+            <a class="nav-link text-white" href="#search">Find a meal</a>
+        </nav>
+    </header>
+
+    <main class="flex-grow-1">
+        <section class="hero py-5" id="search">
+            <div class="container py-md-4">
+                <p class="eyebrow mb-2">YOUR NEXT FAVORITE RECIPE</p>
+                <h1 class="display-5 fw-bold">Good food starts here.</h1>
+                <p class="hero-copy">Discover meals from around the world and learn how to cook them.</p>
+                <form id="searchForm" class="search-panel row g-3 align-items-end mx-0 p-3 p-md-4 rounded-4 shadow-sm">
+                    <div class="col-md-6">
+                        <label for="mealName" class="form-label fw-semibold">Meal name</label>
+                        <input class="form-control form-control-lg" type="search" id="mealName" placeholder="e.g. chicken, pasta, rice" required>
+                    </div>
+                    <div class="col-md-3">
+                        <label for="mealCount" class="form-label fw-semibold">How many results?</label>
+                        <input class="form-control form-control-lg" type="number" id="mealCount" min="1" step="1" value="5" required>
+                    </div>
+                    <div class="col-md-3 d-grid">
+                        <button class="btn btn-search btn-lg" type="submit">Search meals</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section class="container py-5" id="mealSection" aria-labelledby="resultsHeading">
+            <div class="mb-4">
+                <p class="eyebrow mb-1">RECIPE COLLECTION</p>
+                <h2 id="resultsHeading" class="fw-bold mb-2">Search results</h2>
+                <p id="status" class="text-secondary mb-0" role="status" aria-live="polite">Enter a meal name and choose how many recipes you want to see.</p>
+            </div>
+            <!-- Bootstrap responsive grid: one, two or three columns -->
+            <div id="results" class="row g-4"></div>
+            <div class="text-center mt-4">
+                <button id="showAll" type="button" class="btn btn-outline-success px-4 py-2 fw-semibold" hidden>SHOW ALL</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer py-4 mt-auto">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between gap-2">
+            <span>Meal Explorer &copy; 2026</span>
+            <span>Recipe data from <a href="https://www.themealdb.com/" target="_blank" rel="noopener noreferrer">TheMealDB</a></span>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
